@@ -198,7 +198,7 @@
                     <div className="flex-1 p-4 md:p-6 overflow-y-auto" style={{maxHeight: '100vh'}}>
                         <header className="mb-6 flex items-center justify-between">
                             <div>
-                                <h1 className="text-2xl md:text-3xl font-bold text-red-700 flex items-center gap-2">
+                                <h1 className="text-2xl md:text-3xl font-bold text-purple-700 flex items-center gap-2">
                                     <Calculator className="w-8 h-8" />
                                     2027 年菜快速結帳
                                 </h1>
@@ -206,7 +206,7 @@
                             </div>
                             <button 
                                 onClick={resetAll}
-                                className="md:hidden flex items-center gap-1 bg-red-100 text-red-700 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors"
+                                className="md:hidden flex items-center gap-1 bg-purple-100 text-purple-700 px-3 py-2 rounded-lg hover:bg-purple-200 transition-colors"
                             >
                                 <RefreshCcw size={18} />
                                 歸零
@@ -224,8 +224,8 @@
                                             className={`
                                                 relative flex flex-col justify-between p-3 rounded-lg border-2 transition-all active:scale-95 text-left h-28
                                                 ${quantity > 0 
-                                                    ? 'border-red-500 bg-red-50' 
-                                                    : 'border-slate-200 bg-white hover:border-red-200 hover:shadow-md'}
+                                                    ? 'border-purple-500 bg-purple-50' 
+                                                    : 'border-slate-200 bg-white hover:border-purple-200 hover:shadow-md'}
                                             `}
                                         >
                                             <div className="flex justify-between items-start w-full">
@@ -241,7 +241,7 @@
                                             <div className="flex justify-between items-end w-full">
                                                 <span className="text-slate-600 font-medium">${item.price}</span>
                                                 {quantity > 0 && (
-                                                    <span className="bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full min-w-[1.5rem] text-center shadow-sm">
+                                                    <span className="bg-purple-600 text-white text-xs font-bold px-2 py-1 rounded-full min-w-[1.5rem] text-center shadow-sm">
                                                         {quantity}
                                                     </span>
                                                 )}
@@ -257,17 +257,17 @@
                     <div className="bg-white md:w-96 shadow-xl flex flex-col border-l border-slate-200 z-20 md:h-screen sticky top-0">
                         
                         {/* Cart Header */}
-                        <div className="p-4 bg-red-700 text-white flex justify-between items-center shadow-md shrink-0">
+                        <div className="p-4 bg-purple-700 text-white flex justify-between items-center shadow-md shrink-0">
                             <div className="flex items-center gap-2">
                                 <ShoppingCart size={20} />
                                 <span className="font-bold text-lg">購物清單</span>
-                                <span className="bg-red-800 text-red-100 text-xs px-2 py-0.5 rounded-full ml-2">
+                                <span className="bg-purple-800 text-purple-100 text-xs px-2 py-0.5 rounded-full ml-2">
                                     {totalCount} 項商品
                                 </span>
                             </div>
                             <button 
                                 onClick={resetAll}
-                                className="hidden md:flex items-center gap-1 text-sm bg-red-800/50 hover:bg-red-800 px-3 py-1.5 rounded transition-colors"
+                                className="hidden md:flex items-center gap-1 text-sm bg-purple-800/50 hover:bg-purple-800 px-3 py-1.5 rounded transition-colors"
                             >
                                 <RefreshCcw size={14} />
                                 全部歸零
@@ -322,7 +322,7 @@
                                 <div className="flex items-center justify-between">
                                     <div className="flex items-center gap-2 text-slate-700 text-sm">
                                         <Package size={18} />
-                                        <span className="font-bold">運費 <span className="text-red-600">$210</span></span>
+                                        <span className="font-bold">運費 <span className="text-purple-600">$210</span></span>
                                     </div>
                                     <div className="flex items-center gap-2">
                                         <button onClick={() => setShippingUnitsA(Math.max(0, shippingUnitsA - 1))} className="w-7 h-7 flex items-center justify-center rounded-full bg-slate-200 hover:bg-slate-300 text-slate-600"><Minus size={14} /></button>
@@ -334,7 +334,7 @@
                                 <div className="flex items-center justify-between">
                                     <div className="flex items-center gap-2 text-slate-700 text-sm">
                                         <Package size={18} />
-                                        <span className="font-bold">運費 <span className="text-red-600">$270</span></span>
+                                        <span className="font-bold">運費 <span className="text-purple-600">$270</span></span>
                                     </div>
                                     <div className="flex items-center gap-2">
                                         <button onClick={() => setShippingUnitsB(Math.max(0, shippingUnitsB - 1))} className="w-7 h-7 flex items-center justify-center rounded-full bg-slate-200 hover:bg-slate-300 text-slate-600"><Minus size={14} /></button>
@@ -356,7 +356,7 @@
                                             placeholder="0"
                                             value={handlingFee}
                                             onChange={(e) => setHandlingFee(e.target.value)}
-                                            className="w-24 pl-5 py-1 text-right font-bold bg-white border border-slate-300 rounded focus:border-red-500 outline-none text-sm"
+                                            className="w-24 pl-5 py-1 text-right font-bold bg-white border border-slate-300 rounded focus:border-purple-500 outline-none text-sm"
                                         />
                                     </div>
                                 </div>
@@ -388,7 +388,7 @@
                                 )}
                                 <div className="pt-2 mt-2 border-t border-slate-100 flex justify-between items-end">
                                     <span className="text-lg font-bold text-slate-800">總金額</span>
-                                    <span className="text-3xl font-bold text-red-600">{formatMoney(grandTotal)}</span>
+                                    <span className="text-3xl font-bold text-purple-600">{formatMoney(grandTotal)}</span>
                                 </div>
                             </div>
 
